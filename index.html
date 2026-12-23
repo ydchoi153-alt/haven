@@ -716,6 +716,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
       : "Open your browser's menu, then choose Add to Home screen or Install app.";
     how.hidden = !how.hidden;
     btn.setAttribute('aria-expanded', !how.hidden);
+    if (!how.hidden) how.scrollIntoView({ block: 'center' });
   };
 })();
 </script>
