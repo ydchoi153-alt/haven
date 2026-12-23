@@ -1,6 +1,6 @@
-# Only index.html is published, so nothing else in the repo is served.
+# Only the files copied here are published, so nothing else in the repo is served.
 [build]
-  command = "mkdir -p dist && cp index.html dist/"
+  command = "mkdir -p dist && cp -r index.html manifest.webmanifest sw.js icons dist/"
   publish = "dist"
 
 [functions]

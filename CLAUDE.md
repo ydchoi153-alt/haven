@@ -11,6 +11,8 @@ owner is not a programmer: explain things in plain words.
 - Four tabs: Home, Breathe, Talk, Verses. Sounds, Science and Motivate were
   removed on purpose. Don't bring them back unless asked.
 - Verses are matched to feelings by key words in `index.html` (`feelings`).
+- Haven can be added to a phone's home screen and opens offline: `manifest.webmanifest`,
+  `sw.js`, `icons/`. `netlify.toml` lists the files that get published there.
 - Run the backend tests with `node --test tests/*.test.mjs`.
 - Keep Haven calm, warm and short. Prefer improving or removing something over
   adding a tab.
