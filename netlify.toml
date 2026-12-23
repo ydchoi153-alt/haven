@@ -1,0 +1,7 @@
+# Only index.html is published, so nothing else in the repo is served.
+[build]
+  command = "mkdir -p dist && cp index.html dist/"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"

@@ -11,13 +11,14 @@ help them, then build the smallest good version of it.
 
 ## The project
 
-- The whole app is `index.html`: plain HTML, CSS and JavaScript, no build step.
+- The page is `index.html`: plain HTML, CSS and JavaScript, no build step.
   Read it before you propose or change anything; it may have moved on since this
   was written.
+- Use free services only, unless the user approves a cost.
 - Four tabs: Home, Breathe, Talk, Verses. Sounds, Science and Motivate were
   removed on purpose. Don't bring them back unless asked.
-- Talk needs a backend that holds the API key. `TALK_ENDPOINT` is empty until one
-  exists, and Talk then says it is unavailable.
+- Talk uses `netlify/functions/talk.mjs`, which holds the Groq key. Without a
+  key, Talk says it is unavailable. Test with `node --test tests/*.test.mjs`.
 - Haven should feel calm, warm and short. Prefer improving or removing something
   over adding a tab.
 
