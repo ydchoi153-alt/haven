@@ -503,7 +503,7 @@ async function sendMessage() {
     chatHistory.pop();
     if (!chatInput.value) chatInput.value = text; // so they don't have to type it again
     addBubble((e.message === 'busy'
-      ? "Talk is busy right now, so I couldn't reply. Please try again in a minute."
+      ? "Talk has reached its limit for now, so I couldn't reply. It may work again in a minute, or it may take until tomorrow."
       : "Something went wrong and I couldn't reply. Your message is still in the box if you'd like to try again.")
       + ' If you need someone now, call or text 988.', 'them');
   } finally {
